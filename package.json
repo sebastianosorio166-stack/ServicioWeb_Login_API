@@ -1,0 +1,16 @@
+{
+  "name": "servicioweb_login_api",
+  "version": "1.0.0",
+  "description": "Servicio Web para registro e inicio de sesión",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Sebastián Osorio",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
